@@ -2,3 +2,7 @@ Hello
 This is file6.txt
 I am writng some content
 Thank you
+This is file6.txt 
+I am writing some content in this file.
+This is doing in feature01 branch.
+
